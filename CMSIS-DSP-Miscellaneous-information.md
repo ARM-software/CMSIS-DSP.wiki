@@ -1,1 +1,0 @@
-Some miscellaneous additional information for specific topics about CMSIS-DSP
