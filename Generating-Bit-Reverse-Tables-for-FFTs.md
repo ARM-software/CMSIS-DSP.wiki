@@ -151,3 +151,9 @@ Note that the index type for bit reversal has to be changed from uint16_t to uin
 # Contributed tool
 
 A [Python script](https://gist.github.com/rosek86/d0d709852fddf36193071d7f61987bae) was contributed by a user of the library to generate some of those tables.
+
+This repository is also providing CMSIS-DSP FFTs with bigger sizes: [https://github.com/Treeed/Long_FFTs_for_CMSIS_DSP/tree/master](https://github.com/Treeed/Long_FFTs_for_CMSIS_DSP/tree/master)
+
+Code has been duplicated because index type must be changed from uint16_t to uint32_t
+
+Note that external projects have not been checked nor validated.
